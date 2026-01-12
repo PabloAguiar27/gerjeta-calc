@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png"/>
+    <title>Frontend Mentor | Tip calculator app</title>
+    <link rel="stylesheet" href="./style/style.css">
+  </head>
+  <body>
+    <header>
+      <img src="./images/logo.svg" alt="Imagem da logo">
+    </header>
+    <main class="container">
+      <section class="valores">
+        <div class="valor">
+          <h2 class="titulo">Bill</h2>
+          <form class="input-form">
+            <input type="text" placeholder="0" id="inp-number-valor" class="input-number" pattern="^[0-9]+(,[0-9]{1,2})?$|^[0-9]+(\.[0-9]{1,2})?$">
+            <img src="images/icon-dollar.svg" alt="imagem do dólar" class="img-icon">
+          </form>
+        </div>
+        <div class="gorgeta-valor">
+          <h2 class="titulo">Select Tip %</h2>
+          <div class="select-gorgeta">
+            <button class="btn-valor" value="5">5%</button>
+            <button class="btn-valor" value="10">10%</button>
+            <button class="btn-valor" value="15">15%</button>
+            <button class="btn-valor" value="25">25%</button>
+            <button class="btn-valor" value="50">50%</button>
+            <input type="text" id="inp-gorgeta" class="input-gorgeta" placeholder="Custom" pattern="^[0-9]+(,[0-9]{1,2})?$|^[0-9]+(\.[0-9]{1,2})?$">
+          </div>
+        </div>
+        <div class="pessoas-valor">
+          <div class="pessoas-text">
+            <h2 class="titulo">Number of People</h2>
+            <p class="erro-text">Can't be zero</p>
+          </div>
+          <form class="input-form">
+            <input type="text" placeholder="0" id="inp-number-people" class="input-number" pattern="^[0-9]+(,[0-9]{1,2})?$|^[0-9]+(\.[0-9]{1,2})?$">
+            <img src="./images/icon-person.svg" alt="imagem do dólar" class="img-icon">
+          </form>
+        </div>
+      </section>
+      <section class="resultados">
+        <div class="resultado-valores">
+          <div class="gorgeta-pessoa">
+            <div class="texto-valor-resultado">
+              <p class="text-princ">Tip Amount</p>
+              <p class="text-second">/ person</p>
+            </div>
+            <p class="valor-gorgeta">$0.00</p>
+          </div>
+          <div class="valor-total-pessoa">
+            <div class="texto-valor-resultado">
+              <p class="text-princ">Total</p>
+              <p class="text-second">/ person</p>
+            </div>
+            <p class="valor-total">$0.00</p>
+          </div>
+        </div>
+        <button class="btn-reset" id="btn-reset">Reset</button>
+      </section>
+
+      <script src="./js/script.js"></script>
+    </main>
+  </body>
+</html>
+
+<!--   <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
